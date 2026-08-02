@@ -1,0 +1,6 @@
+{
+  "name": "BrawlData",
+  "description": "Brawl Stars analytics platform providing player stats, brawler analytics, battle logs, club insights, and tier lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
